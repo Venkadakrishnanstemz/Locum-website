@@ -1,0 +1,10 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  font-size: 10px;
+}
+
+@media (min-width: 1920px) {
+  :root {
+    font-size: 14px;
+  }
+}

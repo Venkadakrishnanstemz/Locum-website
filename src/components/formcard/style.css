@@ -1,0 +1,61 @@
+.formField {
+  padding: 10px;
+}
+
+@media (max-width: 1024px) {
+  .row.align-items-center {
+    flex-direction: column !important;
+  }
+
+  .leftcard {
+    width: 100% !important;
+    padding: 16px;
+    order: 2;
+  }
+
+  #formCard {
+    width: 100% !important;
+    padding: 16px;
+    order: 1;
+  }
+
+  .image-3d-hover {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+  }
+
+  .job-card {
+    text-align: center;
+    margin-top: 2rem;
+  }
+
+  .MuiButton-root {
+    width: 100% !important;
+  }
+
+  input,
+  .MuiInputBase-input {
+    font-size: 1rem !important;
+    padding: 10px 12px !important;
+  }
+}
+
+@media (min-width: 1920px) {
+  .formField {
+    padding: 25px;
+    font-size: 18px;
+  }
+
+  input,
+  .MuiInputBase-input {
+    font-size: 1rem !important;
+    padding: 10px 12px !important;
+    margin-bottom: 5px !important;
+  }
+
+  .fieldWidth {
+    margin-bottom: 30px;
+  }
+}
